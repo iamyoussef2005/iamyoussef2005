@@ -27,5 +27,5 @@ Software Engineering student at **Damascus University** building reliable **back
 
 ### Contact
 
-- **Email:** [j12705461@gmail.com](mailto:j12705461@gmail.com)
+- **Email:** [yousef.ahmad.dev@outlook.com](mailto:yousef.ahmad.dev@outlook.com)
 - **GitHub:** [@iamyoussef2005](https://github.com/iamyoussef2005)
